@@ -15,8 +15,8 @@ import groupPhoto from "../assets/photos/class-group-photo.jpg";
 import schoolyard from "../assets/photos/outreach-pads-schoolyard.jpg";
 
 export const heroPhoto = {
-  src: schoolyard,
-  alt: "A YAY Foundation volunteer stands with schoolgirls who are holding up packs of sanitary pads in a school yard.",
+  src: leaflets,
+  alt: "A crowd of schoolgirls reach out for health leaflets handed out by a YAY Foundation volunteer.",
 };
 
 export const stats = [
@@ -110,7 +110,7 @@ export const events = [
 export type Photo = { src: ImageMetadata; alt: string; caption: string };
 
 export const gallery: Photo[] = [
-  { src: leaflets, alt: "A crowd of schoolgirls reach out for leaflets handed out by a YAY Foundation volunteer.", caption: "Health leaflets going round" },
+  { src: schoolyard, alt: "A YAY Foundation volunteer stands with schoolgirls holding up packs of sanitary pads in a school yard.", caption: "Sanitary pads for every girl" },
   { src: facilitator, alt: "A facilitator speaks into a microphone to a hall of seated students.", caption: "A facilitator takes questions" },
   { src: notes, alt: "Students in uniform writing notes during a session.", caption: "Taking notes" },
   { src: listening, alt: "Students in purple shirts listening closely during a talk.", caption: "Listening in" },
