@@ -23,7 +23,7 @@ export const stats = [
   { value: 1700, suffix: "+", text: "students reached in school outreaches since February 2025" },
   { value: 1400, suffix: "+", text: "sanitary pad packs placed in girls' hands" },
   { value: 4, suffix: "", text: "regions of Nigeria: West, North, East and South" },
-  { value: 10000, suffix: "", text: "lives to touch by 2030, our headline target" },
+  { value: 100000, suffix: "", text: "lives to touch by 2030, our headline target" },
 ];
 
 export const values = ["inclusivity", "hygiene", "education", "sustainability"];
@@ -31,7 +31,7 @@ export const values = ["inclusivity", "hygiene", "education", "sustainability"];
 export const pillars = [
   {
     title: "Hygiene, health and human dignity",
-    text: "We work to end period poverty. Girls receive sanitary pads and plain-spoken teaching on menstrual health, and communities learn the hygiene habits that stop disease from spreading.",
+    text: "We work to end period poverty. Girls receive sanitary pads and plain-spoken teaching on menstrual health, and communities learn the hygiene habits that stop diseases from spreading.",
     sdgs: [3, 5],
   },
   {
@@ -122,9 +122,9 @@ export const gallery: Photo[] = [
 export const targets = [
   { big: "1,500", unit: "girls trained in menstrual hygiene", indicator: "Menstrual hygiene training", target: "At least 1,500 girls", sdgs: ["SDG 3", "SDG 4", "SDG 5"], how: "School workshops, hygiene pack distribution, peer educator networks" },
   { big: "5,000", unit: "people reached within 12 months", indicator: "Community outreach", target: "5,000 people within 12 months", sdgs: ["SDG 10", "SDG 11"], how: "Town hall sessions, educational rallies, digital campaigns" },
-  { big: "10,000", unit: "lives touched by 2030", indicator: "Long-term human impact", target: "10,000 lives by 2030", sdgs: ["SDGs 1 to 17"], how: "Multi-state expansion, civic education, youth leadership programmes" },
+  { big: "100,000", unit: "lives touched by 2030", indicator: "Long-term human impact", target: "100,000 lives by 2030", sdgs: ["SDGs 1 to 17"], how: "Multi-state expansion, civic education, youth leadership programmes" },
   { big: "Ministries", unit: "formal partnerships with state ministries", indicator: "Institutional partnerships", target: "Formal partnerships with state ministries", sdgs: ["SDG 17"], how: "Ministry approvals, public sector co-sponsorship, school alignment" },
-  { big: "Every child", unit: "boys, neurodivergent youth and children with disabilities included", indicator: "Inclusive engagement", target: "Boys, neurodivergent youth and children with disabilities included", sdgs: ["SDG 5", "SDG 10"], how: "Male advocacy workshops, accessibility initiatives" },
+  { big: "Every child", unit: "boys, girls, neurodivergent youth and children with disabilities included", indicator: "Inclusive engagement", target: "Boys, neurodivergent youth and children with disabilities included", sdgs: ["SDG 5", "SDG 10"], how: "Male advocacy workshops, accessibility initiatives" },
 ];
 
 export const goals = [
