@@ -3,6 +3,6 @@ import { defineConfig } from "astro/config";
 
 // When the custom domain is ready, change `site` to it (e.g. https://yayfoundation.org).
 export default defineConfig({
-  site: "www.yayfoundationafrica.org",
+  site: "https://yayfoundationafrica.org",
   trailingSlash: "ignore",
 });
